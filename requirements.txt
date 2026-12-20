@@ -1,0 +1,10 @@
+pymupdf
+boto3
+anthropic
+httpx
+python-dotenv
+pandas
+ipykernel
+nbformat
+nbconvert
+jsonschema

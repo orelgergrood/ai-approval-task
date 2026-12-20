@@ -1,0 +1,30 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.aws/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local operating-system and editor files
+.DS_Store
+._*
+.idea/
+*.swp
+*.swo
+
+# Confidential source documents and generated results.
+# Supply required submission results separately through the submission channel.
+data/
+output/
